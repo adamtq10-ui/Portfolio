@@ -1,0 +1,17 @@
+.grid-container{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr));
+  grid-template-rows: 150px auto 150px;
+  row-gap: 50px;
+  column-gap: 20px;
+  background-color: orange;
+  padding: 10px;
+  cursor: progress;
+}
+.grid-items{
+  background-color: navajowhite;
+  border: 1px splid navy ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

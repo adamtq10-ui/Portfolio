@@ -1,0 +1,17 @@
+body{
+    background-color: aquamarine;
+}
+#yup{
+    color: rgb(229, 209, 209);
+    background-color: rgb(160, 93, 26);
+    border: 1px; 
+    text-align: center;
+}
+h1,h2,h3{
+    color: blue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration: line-through;
+}
+#hero{
+    color: brown;
+}
