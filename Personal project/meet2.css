@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --cyan-600:#4D96A9;
+    --cyan-300: #8FE3F9;
+    --purple-600: #855fb1;
+    --purple-300: #D9B8FF;
+    --slate-900: #28283D;
+    --slate-600: #87879d;
+    --slate-300: #D1D1DF;
+    --white: #FAFAFA;
+}
+body{
+    font-family: hit;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+}
+.logo img{
+    width: 118px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}

@@ -1,17 +1,36 @@
-.grid-container{
-  display: grid;
-  grid-template-columns: repeat(3, minmax(100px, 1fr));
-  grid-template-rows: 150px auto 150px;
-  row-gap: 50px;
-  column-gap: 20px;
-  background-color: orange;
-  padding: 10px;
-  cursor: progress;
+body{
+ background-color: #080C20;
 }
-.grid-items{
-  background-color: navajowhite;
-  border: 1px splid navy ;
+.logo{
+  text-align: center;
+  padding: 16px 16px;
+}
+.hero{
+  font-family:  Georgia, Times, 'Times New Roman', serif;
   display: flex;
-  align-items: center;
   justify-content: center;
+  padding-top: 64px;
+  padding-bottom: 64px;
 }
+h2{
+  text-align: center;
+  color: white;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 32px;
+  line-height: 120%;
+}
+p{
+  text-align: center;
+  color: #777F98;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+  font-size: 15px;
+  line-height: 160%;
+  }
+  .mouse{
+    display: flex;
+    justify-content: center;
+    padding-top: 32px;
+  }
+  .icon1{
+    display:grid;
+  }
