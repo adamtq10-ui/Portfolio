@@ -1,41 +1,16 @@
-.sidebar{
-    color: navajowhite;
-    background-color: navy;
-    box-sizing: content-box;
-    padding: 5px 10px;
-    font-size: 20px;
-    font-family: fantasy;
-    text-align: center;
+.background {
+  background-image: url("/logos/Background.png");
+  background-size: fil-content;
+  background-position: center;
+  min-height: 750px;
 }
-.sidebar:hover{
-    background: orange;
-}
-.sidebar{
-    transition: 0.20s ease;
+.btn{
+    background-color: #25DAC5;
     color: white;
 }
-.sidebar{
-    cursor:progress;
+.form-check-input{
+    background-color: #25DAC5;
 }
-.content{
-    box-sizing: border-box;
-    padding: 5px 10px;
-    background-color: orange;
-    color: brown;
-    font-size: 15px;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    text-align: center;
-}
-.content:hover{
-    background: navy;
-}
-.content{
-    transition: 0.20s ease;
-    color: white;
-}
-.content{
-    cursor: progress;
-}
-div:last-child{
-    color: red;
+.form-check-label{
+    color:#15143966 ;
 }

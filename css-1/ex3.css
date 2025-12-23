@@ -1,9 +1,21 @@
-.nav-link{
- text-decoration: none;
- color: navy;
- padding: 20px;
+section{
+    margin-top: 75px;
 }
-.nav-link:hover{
-text-decoration: underline;
-color: red;
+h1{
+    letter-spacing: -1px;
+    word-spacing: 1px;
+    line-height: 100%;
+    font-size: 80px;
+}
+.content-text{
+      max-width: 540px;
+      font-size: 18px;
+      line-height: 155%;
+}
+button{
+    width: fit-content;
+}
+.hero-img{
+    max-height: 640px;
+
 }

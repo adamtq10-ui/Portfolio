@@ -1,36 +1,118 @@
-body{
- background-color: #080C20;
+
+body {
+  background-color: #080C20;
+  margin: 0;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
 }
-.logo{
-  text-align: center;
-  padding: 16px 16px;
-}
-.hero{
-  font-family:  Georgia, Times, 'Times New Roman', serif;
+
+
+.logo {
   display: flex;
   justify-content: center;
-  padding-top: 64px;
-  padding-bottom: 64px;
 }
-h2{
+
+.p,
+.icon1,
+.icon2,
+.icon3,
+.icon4,
+.second {
+  text-align: center;
+  color: #777F98;
+  font-size: 15px;
+  line-height: 160%;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: center;
+  padding: 64px 0;
+  font-family: Georgia, serif;
+}
+
+h2,
+.launch {
   text-align: center;
   color: white;
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   font-size: 32px;
   line-height: 120%;
 }
-p{
+
+
+.icon1,
+.icon2,
+.icon3,
+.icon4 {
+  margin: 90px 0;
+}
+
+
+.mouse {
+  display: flex;
+  justify-content: center;
+  margin: 90px 0;
+}
+
+
+.dip {
   text-align: center;
-  color: #777F98;
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
-  font-size: 15px;
-  line-height: 160%;
+  color: white;
+  background-color: #093F68;
+  border: 2px solid #3EE9E5;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 90px auto;
+  max-width: 400px;
+}
+
+.theerd {
+  color: black;
+  background-color: #3EE9E5;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 90px auto;
+  max-width: 400px;
+}
+
+
+.price {
+  font-size: 50px;
+  font-weight: 900;
+}
+
+
+.btn1,
+.btn2 {
+  display: block;
+  margin: 20px auto;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn1 {
+  background-color: #093F68;
+  color: white;
+  border: 1px solid #3EE9E5;
+}
+
+.btn2 {
+  background-color: #3EE9E5;
+  color: black;
+  border: 1px solid #093F68;
+}
+
+@media (min-width: 768px) {
+  h2,
+  .launch {
+    font-size: 40px;
   }
-  .mouse{
-    display: flex;
-    justify-content: center;
-    padding-top: 32px;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding: 100px 0;
   }
-  .icon1{
-    display:grid;
-  }
+}
